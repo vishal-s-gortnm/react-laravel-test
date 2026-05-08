@@ -16,8 +16,11 @@ import { WishListProvider } from "./context/WishListContext";
 import { CartProvider } from "./context/CartContext";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
 import Login from "./pages/Login";
 import SignUp from "./pages/SignUp";
+
 
 const router = createBrowserRouter([
   {

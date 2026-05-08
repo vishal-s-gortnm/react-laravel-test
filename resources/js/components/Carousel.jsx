@@ -12,25 +12,26 @@ const Carousel = () => {
         speed: 3000,
         autoplaySpeed: 3000,
         adaptiveHeight: true,
-        cssEase: "ease-in"
+        cssEase: "ease-in",
+        arrows: true,
     };
     return (
-        <div className='max-w-[90%] mx-auto'>
-            <Slider {...settings}>
+<div className="w-full max-w-screen-xl mx-auto overflow-hidden">
+<Slider {...settings}>
                 <div>
-                    <img src={arr[0]} alt="slides" />
+                <img src={arr[0]} alt="slides" className="w-full h-[220px] sm:h-[320px] md:h-[420px] object-cover" />                    
                 </div>
                 <div>
-                    <img src={arr[1]} alt="slides" />
+                <img src={arr[1]} alt="slides" className="w-full h-[220px] sm:h-[320px] md:h-[420px] object-cover" />                    
                 </div>
                 <div>
-                    <img src={arr[2]} alt="slides" />
+                <img src={arr[2]} alt="slides" className="w-full h-[220px] sm:h-[320px] md:h-[420px] object-cover" />                    
                 </div>
                 <div>
-                    <img src={arr[3]} alt="slides" />
+                <img src={arr[3]} alt="slides" className="w-full h-[220px] sm:h-[320px] md:h-[420px] object-cover" />                    
                 </div>
                 <div>
-                    <img src={arr[4]} alt="slides" />
+                <img src={arr[4]} alt="slides" className="w-full h-[220px] sm:h-[320px] md:h-[420px] object-cover" />                    
                 </div>
             </Slider>
         </div>

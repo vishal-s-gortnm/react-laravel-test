@@ -51,3 +51,26 @@
 .scroll-container::-webkit-scrollbar-thumb:hover, body::-webkit-scrollbar {
     background: #777777;
 }
+
+
+.slick-prev,
+.slick-next {
+  z-index: 20 !important;
+  width: 36px !important;
+  height: 36px !important;
+}
+
+.slick-prev {
+  left: 10px !important;
+}
+
+.slick-next {
+  right: 10px !important;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  font-size: 36px !important;
+  color: #111 !important; /* black arrows */
+  opacity: 1 !important;
+}
